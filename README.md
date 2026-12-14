@@ -1,52 +1,40 @@
-# 🛃 Customs Interview Questions Bangladesh | কাস্টমস ইন্টারভিউ প্রশ্ন
+# Customs Interview Questions Bangladesh — কাস্টমস ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+কাস্টমস কর্মকর্তা পদের ভাইভায় **NBR, কাস্টমস শুল্ক, VAT** আর **চোরাচালান প্রতিরোধে সততা** থেকে প্রশ্ন আসে। এই পেজে **customs officer viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Customs Interview Questions Bangladesh** by **Easy CV BD** helps customs officer candidates prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ customs প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/customs-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**কাস্টমস ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড কাস্টমস কর্মকর্তা প্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Introduce yourself and your district.
+2. Why do you want to join Customs?
+3. What are the main duties of Customs?
+4. What is customs duty and VAT?
+5. How do you prevent smuggling honestly?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 🛃 Live Customs Interview Questions | https://easycvbd.com/interview-question-generator/customs-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **NBR ও রাজস্ব** — জাতীয় রাজস্ব বোর্ডের কাজ ও আয়ের উৎস
+- **শুল্ক ও VAT** — আমদানি শুল্ক, মূল্য সংযোজন কর ও ছাড়ের নিয়ম
+- **বন্দর ও আমদানি-রপ্তানি** — প্রধান বন্দর, বিল অব এন্ট্রি ও পণ্য খালাস
+- **নিজের জেলা ও সাম্প্রতিক বিষয়** — জেলার তথ্য ও দেশের হালনাগাদ খবর
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Introduce yourself and your district. | নিজের ও জেলার পরিচয় দিন। |
-| 2 | Why do you want to join Customs? | কেন কাস্টমসে যোগ দিতে চান? |
-| 3 | What are the main duties of Customs? | কাস্টমসের প্রধান দায়িত্ব কী? |
-| 4 | What is customs duty and VAT? | কাস্টমস শুল্ক ও ভ্যাট কী? |
-| 5 | How do you prevent smuggling honestly? | সৎভাবে চোরাচালান কীভাবে প্রতিরোধ করেন? |
+- NBR, শুল্ক, VAT ও সাম্প্রতিক বিষয় রিভিশন দিন
+- আনুষ্ঠানিক পোশাকে ভদ্রভাবে উত্তর দিন, সব মূল সার্টিফিকেট সঙ্গে নিন
+- সততা নিয়ে প্রশ্নে বাস্তবসম্মত ও দৃঢ় উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise NBR, duty, VAT, and current affairs. | NBR, শুল্ক, ভ্যাট ও সাম্প্রতিক বিষয় রিভিশন দিন। |
-| Dress formally and answer politely. | আনুষ্ঠানিক পোশাক পরুন ও ভদ্রভাবে উত্তর দিন। |
-| Carry all original certificates. | সব মূল সার্টিফিকেট নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ customs category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Government Job CV Format](https://github.com/easycvbd/govt-job-cv-format) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-customs interview questions bangladesh, customs officer viva bd, customs job interview, কাস্টমস ইন্টারভিউ প্রশ্ন, কাস্টমস ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — customs interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
